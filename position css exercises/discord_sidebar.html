@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Discord Sidebar</title>
+        <style>
+            p{
+                margin: 0;
+            }
+            .main{
+                position: fixed;
+                background-color: rgb(23, 23, 23);
+                top: 0;
+                bottom: 0;
+                left: 0;
+                width: 85px;
+                padding-top: 20px;
+            }
+            .images{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+            }
+            .images img{
+                height: 55px;
+                width: 55px;
+                object-fit: cover;
+                border-radius: 27px;
+                margin-bottom: 8px;
+            }
+            .main2{
+                position: fixed;
+                background-color: rgb(40, 39, 39);
+                top: 0;
+                bottom: 0;
+                left: 85px;
+                width: 250px;
+            }
+            .info{
+                display: flex;
+                flex-direction: column;
+                padding-top: 20px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+            .info1{
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+
+                font-family: Roboto, Arial;
+                font-size: 18px;
+                font-weight: 600;
+                color: white;
+                margin-bottom: 18px;
+            }
+            .info1 div{
+                flex:1;
+            }
+            .info1 p{
+                font-size: 25px;
+                color: rgb(109, 108, 108);
+            }
+            .info2{
+                font-family: Roboto, Arial;
+                font-size: 18px;
+                font-weight: 600;
+                color: rgb(109, 108, 108);
+                margin-bottom: 18px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="main">
+            <DIV class="images">
+                <img src="/images/thumbnail/image-4.jpg" alt="">
+                <img src="/images/thumbnail/image-7.jpg" alt="">
+                <img src="/images/thumbnail/image-11.png" alt="">
+            </DIV>
+        </div>
+        <div class="main2">
+            <div class="info">
+                <div class="info1">
+                    <div>
+                        INFO
+                    </div>
+                    <p>+</p>
+                </div>
+                <div class="info2"># new-videos</div>
+                <div class="info2"># updates</div>
+                <div class="info2"># faq</div>
+            </div>
+        </div>
+    </body>
+</html>

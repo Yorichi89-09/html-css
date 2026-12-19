@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Flex Practice Search engine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="exercises/model3.css" />
+        <style>
+
+           
+            .overall-design{
+                background-color: rgb(132, 0, 193);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                height: 75px;
+            }
+
+
+            /* .Search-bar{
+                
+                border: none;
+                border-radius: 22px;
+
+            } */
+
+
+            .box-search-bar{
+                flex:1;
+                max-width: 650px;
+                margin-left: 20px;
+                margin-right: 30px;
+            }
+
+            .search-bar{
+                width: 100%;
+                height: 35px;
+                border: none;
+                border-radius: 30px;
+                /* margin-left: 12px;
+                margin-right: 20px;
+                padding-right: 30px; */
+            }
+
+            input{
+                padding-left: 15px;
+            }
+
+
+            input::placeholder{
+                /* margin-left: 30px; */
+                font-size: 18px;
+                color: grey;
+
+
+            }
+
+            .home-tag{
+                font-family: Roboto;
+                margin:18px;
+                color: white;
+                font-weight: 500;
+                font-size: 22px;
+            }
+
+
+            .button{
+                /* width: 100%; */
+                /* margin-right: 15px; */
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .button-tag{
+                /* margin: 20px; */
+                border: 3px solid white;
+                padding: 12px;
+                color: white;
+                font-size: 24px;
+                font-family: Roboto;
+                font-weight: 500;
+                background-color: rgb(132, 0, 193);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="overall-design">
+            <div>
+                <p class="home-tag">Home</p>
+            </div>
+            <div class="box-search-bar">
+                <input class="search-bar" type="text" placeholder="Search">
+            </div>
+            <div class="button">
+                <button class="button-tag">Download</button>
+            </div>
+        </div>
+    </body>
+</html>
